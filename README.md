@@ -73,17 +73,17 @@ A laundry and dry-cleaning service with a live site and the backend to run it: q
 
 - Quote-to-order conversion and a nine-stage fulfilment pipeline, from pending to delivered.
 - Custom JWT and bcrypt admin authentication with no third-party auth provider.
-- Every status change recorded in an order history and emailed to the customer.
+- Every status change recorded in an order history and emailed to the customer; the database sits behind deny-all row-level security.
 
 [Live site](https://ai-laundry-basket.vercel.app/) &nbsp;·&nbsp; [Repository](https://github.com/krishrp1/ai-laundry-basket)
 
 ### Kreku AI Command Centre
-An interface in the shape of a personal AI operating system, with a 3D core, a draggable dashboard and a streaming assistant.
+An interface in the shape of a personal AI operating system, in charcoal liquid glass, with a 3D core, a draggable dashboard and a streaming assistant.
 
 <sub>Next.js · React · TypeScript · Tailwind CSS · React Three Fiber · Gemini API</sub>
 
-- A React Three Fiber core at the centre of thirteen draggable dashboard widgets, with the layout saved.
-- A streaming Gemini assistant with an offline fallback, a command palette and a simulated terminal.
+- A React Three Fiber glass core at the centre of thirteen draggable widgets, each marked live or simulated, with the layout saved.
+- A streaming Gemini assistant with an offline fallback and per-visitor rate limiting on Upstash Redis, a command palette and a simulated terminal.
 - State in Zustand and TanStack Query; heavy 3D code loaded only when it is needed.
 
 [Live site](https://kreku-ai-command-centre.vercel.app/) &nbsp;·&nbsp; [Repository](https://github.com/krishrp1/kreku-ai-command-centre)
