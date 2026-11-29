@@ -121,5 +121,5 @@ A study platform for semester-scoped notes, comments and discussion forums.
 
 <!-- Footer: the three working principles, set quietly. -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e2a52,45:141826,100:0d0d0d&height=72&section=footer&text=Start%20from%20the%20data.%20Own%20the%20whole%20slice.%20Build%20for%20real%20people.&fontSize=15&fontColor=7f9cf5&animation=fadeIn" width="100%" alt="Start from the data. Own the whole slice. Build for real people." />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e2a52,45:141826,100:0d0d0d&height=72&section=footer&text=Start%20from%20the%20data.%20Own%20the%20whole%20slice.%20Build%20for%20real%20people.&fontSize=15&fontColor=f2f2f2&animation=fadeIn" width="100%" alt="Start from the data. Own the whole slice. Build for real people." />
 </p>
