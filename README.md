@@ -1,6 +1,6 @@
-<!-- Header: Capsule Render, charcoal with white type, a single fade-in. -->
+<!-- Header: Capsule Render, charcoal fading into deep cobalt, white type, a single fade-in. -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,100:1f1f1f&height=180&section=header&text=Krish%20Ramesh%20Pareet&fontColor=f2f2f2&fontSize=44&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Backend%20Engineering%20%C2%B7%20AI%2FML&descAlignY=66&descSize=16&animation=fadeIn" width="100%" alt="Krish Ramesh Pareet. Full-Stack Developer, Backend Engineering, AI/ML." />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,55:141826,100:1e2a52&height=180&section=header&text=Krish%20Ramesh%20Pareet&fontColor=f2f2f2&fontSize=44&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Backend%20Engineering%20%C2%B7%20AI%2FML&descAlignY=66&descSize=16&animation=fadeIn" width="100%" alt="Krish Ramesh Pareet. Full-Stack Developer, Backend Engineering, AI/ML." />
 </p>
 
 <p align="center">
@@ -102,12 +102,12 @@ A study platform for semester-scoped notes, comments and discussion forums.
 ## GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=krishrp1&show_icons=true&hide_rank=true&custom_title=GitHub%20activity&hide=stars,issues,contribs&hide_border=true&bg_color=0d0d0d&title_color=f2f2f2&text_color=a3a3a3&icon_color=d4d4d4&cache_seconds=21600" alt="GitHub statistics for krishrp1" />
-  <img height="165" src="https://streak-stats.demolab.com?user=krishrp1&hide_border=true&background=0d0d0d&ring=d4d4d4&fire=d4d4d4&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=f2f2f2&sideLabels=a3a3a3&dates=737373&stroke=262626" alt="GitHub contribution streak for krishrp1" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=krishrp1&show_icons=true&hide_rank=true&custom_title=GitHub%20activity&hide=stars,issues,contribs&hide_border=true&bg_color=0d0d0d&title_color=f2f2f2&text_color=a3a3a3&icon_color=7f9cf5&cache_seconds=21600" alt="GitHub statistics for krishrp1" />
+  <img height="165" src="https://streak-stats.demolab.com?user=krishrp1&hide_border=true&background=0d0d0d&ring=7f9cf5&fire=7f9cf5&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=f2f2f2&sideLabels=a3a3a3&dates=737373&stroke=262626" alt="GitHub contribution streak for krishrp1" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krishrp1/krishrp1/output/contributions.svg" width="100%" alt="Contribution graph for krishrp1, in grey" />
+  <img src="https://raw.githubusercontent.com/krishrp1/krishrp1/output/contributions.svg" width="100%" alt="Contribution graph for krishrp1, in grey with the busiest days in cobalt" />
 </p>
 
 ## Contact
@@ -121,5 +121,5 @@ A study platform for semester-scoped notes, comments and discussion forums.
 
 <!-- Footer: the three working principles, set quietly. -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f1f1f,100:0d0d0d&height=72&section=footer&text=Start%20from%20the%20data.%20Own%20the%20whole%20slice.%20Build%20for%20real%20people.&fontSize=15&fontColor=8a8a8a&animation=fadeIn" width="100%" alt="Start from the data. Own the whole slice. Build for real people." />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e2a52,45:141826,100:0d0d0d&height=72&section=footer&text=Start%20from%20the%20data.%20Own%20the%20whole%20slice.%20Build%20for%20real%20people.&fontSize=15&fontColor=7f9cf5&animation=fadeIn" width="100%" alt="Start from the data. Own the whole slice. Build for real people." />
 </p>

@@ -1,7 +1,7 @@
 name: Contribution graph
 
-# Draws the contribution graph in charcoal and white once a day and publishes it to the
-# `output` branch, which the profile README reads.
+# Draws the contribution graph once a day, in grey with the busiest days in cobalt, and publishes
+# it to the `output` branch, which the profile README reads.
 on:
   schedule:
     - cron: "0 0 * * *"
@@ -24,7 +24,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/contributions.svg?color_snake=#f2f2f2&color_dots=#161616,#2e2e2e,#525252,#8a8a8a,#d4d4d4
+            dist/contributions.svg?color_snake=#7f9cf5&color_dots=#161616,#2e2e2e,#525252,#4d5f99,#7f9cf5
 
       - uses: crazy-max/ghaction-github-pages@v5
         with:
