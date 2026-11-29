@@ -12,6 +12,9 @@ on:
 permissions:
   contents: write
 
+# one run at a time, so two runs never race to create the output branch
+concurrency: contribution-graph
+
 jobs:
   generate:
     runs-on: ubuntu-latest
