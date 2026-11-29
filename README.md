@@ -93,9 +93,9 @@ A study platform for semester-scoped notes, comments and discussion forums.
 
 <sub>Next.js · PostgreSQL · Prisma · JWT authentication · Supabase Storage</sub>
 
-- JWT sessions in HttpOnly cookies and role-based access for students and admins.
-- Authorization re-checked against the database on every request.
-- PDF notes kept in a private Supabase Storage bucket, served through the app.
+- Role-based access from one permission table, re-checked against the database on every request, with moderation and an audit log.
+- PDFs upload straight to a private Supabase Storage bucket through signed URLs, up to 50 MB, and are verified before they are recorded.
+- JWT sessions in HttpOnly cookies, Postgres behind deny-all row-level security, and 48 Vitest tests.
 
 [Live demo](https://cram-cloud.vercel.app/) &nbsp;·&nbsp; [Repository](https://github.com/krishrp1/cram-cloud)
 
