@@ -40,7 +40,7 @@ Finance and Fee Management module of a college-wide ERP (8 schemas, 138 tables).
 
 - Refining a PostgreSQL 16 schema: `NUMERIC(12,2)` money, append-only receipt triggers, computed fee-clearance views.
 - FastAPI services and Next.js / TypeScript portals for fee demands, challans and role-based access.
-- Razorpay with HMAC-verified webhooks and idempotent settlement; refunds kept safe under concurrency with row-level locking. Verified by 66 smoke checks and 9/9 concurrency tests.
+- Razorpay with HMAC-verified webhooks and idempotent settlement; refunds kept safe under concurrency with row-level locking.
 
 ## Stack
 
@@ -62,7 +62,6 @@ A live print service for my classmates: upload a PDF, pay by UPI and get the pag
 
 - The server counts the pages and sets the price. Payment is by UPI, with a QR code or an app link, and every order has a private tracking link.
 - PDFs of up to 25 MB upload straight to a private Supabase Storage bucket through signed URLs. Encrypted, scripted and decompression-bomb files are rejected.
-- 86 Vitest tests covering pricing, payments and parallel orders.
 
 [Live service](https://teenrupaye.netlify.app/) &nbsp;·&nbsp; [Case study](https://krish-pareet.vercel.app/work/teenrupaye.html)
 
@@ -73,7 +72,7 @@ A MERN stack wallet in Razorpay test mode, built with a classmate: add money, se
 
 - Each balance change and its append-only ledger entry are saved in one MongoDB transaction.
 - Idempotency keys, conditional balance updates and HMAC-verified webhooks prevent double charges and overdrafts.
-- A reconciliation job runs every minute to settle missed payments. 23 server tests, one with 20 simultaneous debits.
+- A reconciliation job runs every minute to settle missed payments.
 
 [Case study](https://krish-pareet.vercel.app/work/rupeerecord.html)
 
