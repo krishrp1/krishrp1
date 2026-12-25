@@ -48,23 +48,34 @@ Finance and Fee Management module of a college-wide ERP (8 schemas, 138 tables).
 |---|---|
 | **Languages** | Python · C++ · JavaScript · TypeScript · SQL |
 | **Frontend** | React.js · Next.js · HTML5 · CSS3 · Tailwind CSS |
-| **Backend** | FastAPI · Node.js · REST APIs · Prisma ORM · JWT authentication · Razorpay API |
-| **Databases** | PostgreSQL · Supabase · MySQL · Oracle |
+| **Backend** | FastAPI · Node.js · Express.js · REST APIs · Prisma ORM · JWT authentication · Razorpay API |
+| **Databases** | PostgreSQL · MongoDB · Supabase · MySQL · Oracle |
 | **Tools** | Git · GitHub · VS Code · Postman · Vercel · Test-driven development · GenAI and prompt writing |
 | **Core CS** | Data structures and algorithms · DBMS · Operating systems · Computer networks · OOP · System design · Concurrency · Database normalisation |
 
 ## Featured projects
 
-### ExoScope AI
-An exoplanet-vetting observatory: a dual-view 1D CNN classifies NASA Kepler light curves as confirmed planet or false positive.
+### Teen Rupaye
+A live print service for my classmates: upload a PDF, pay by UPI and get the pages in class. It has printed over 1,000 pages for paying customers.
 
-<sub>Next.js 16 · TypeScript · FastAPI · TensorFlow/Keras · Plotly.js</sub>
+<sub>Next.js 16 · TypeScript · Prisma · PostgreSQL (Supabase) · Tailwind CSS</sub>
 
-- 4,136 labelled Kepler signals, split by host star so no test star is seen in training.
-- 96.0% ROC-AUC and 90.4% accuracy on 626 held-out signals, with 44.6K parameters.
-- A FastAPI backend with WebSocket training telemetry behind an interactive Next.js observatory.
+- The server counts the pages and sets the price. Payment is by UPI, with a QR code or an app link, and every order has a private tracking link.
+- PDFs of up to 25 MB upload straight to a private Supabase Storage bucket through signed URLs. Encrypted, scripted and decompression-bomb files are rejected.
+- 86 Vitest tests covering pricing, payments and parallel orders.
 
-[Live demo](https://exoscope-ai.vercel.app/) &nbsp;·&nbsp; [Repository](https://github.com/krishrp1/exoscope-ai)
+[Live service](https://teenrupaye.netlify.app/) &nbsp;·&nbsp; [Case study](https://krish-pareet.vercel.app/work/teenrupaye.html)
+
+### RupeeRecord
+A MERN stack wallet in Razorpay test mode, built with a classmate: add money, send it by email or mobile number, and withdraw it to a bank account or UPI ID.
+
+<sub>MongoDB · Express.js · React.js · Node.js · Razorpay API</sub>
+
+- Each balance change and its append-only ledger entry are saved in one MongoDB transaction.
+- Idempotency keys, conditional balance updates and HMAC-verified webhooks prevent double charges and overdrafts.
+- A reconciliation job runs every minute to settle missed payments. 23 server tests, one with 20 simultaneous debits.
+
+[Case study](https://krish-pareet.vercel.app/work/rupeerecord.html)
 
 ### A&amp;I Laundry Basket
 A laundry and dry-cleaning service with a live site and the backend to run it: quotes, orders, an admin dashboard and transactional email.
@@ -87,17 +98,6 @@ An interface in the shape of a personal AI operating system, in charcoal liquid 
 - State in Zustand and TanStack Query; heavy 3D code loaded only when it is needed.
 
 [Live site](https://kreku-ai-command-centre.vercel.app/) &nbsp;·&nbsp; [Repository](https://github.com/krishrp1/kreku-ai-command-centre)
-
-### Cram Cloud
-A study platform for semester-scoped notes, comments and discussion forums.
-
-<sub>Next.js · PostgreSQL · Prisma · JWT authentication · Supabase Storage</sub>
-
-- Role-based access from one permission table, re-checked against the database on every request, with moderation and an audit log.
-- PDFs upload straight to a private Supabase Storage bucket through signed URLs, up to 50 MB, and are verified before they are recorded.
-- JWT sessions in HttpOnly cookies, Postgres behind deny-all row-level security, and 48 Vitest tests.
-
-[Live demo](https://cram-cloud.vercel.app/) &nbsp;·&nbsp; [Repository](https://github.com/krishrp1/cram-cloud)
 
 ## GitHub
 
